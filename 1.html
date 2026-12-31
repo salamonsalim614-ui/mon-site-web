@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *{
+            margin:0;
+            padding:0;}
+            body::before{
+             
+    background-image: url("https://static.vecteezy.com/ti/photos-gratuite/p2/2474255-paysage-naturel-avec-vue-sur-le-lac-ritsa-gratuit-photo.jpg");
+
+    background-size: cover;
+    background-position: center;
+  
+
+    opacity: 0.5;
+    
+        }
+        h2{
+            color:rgb(237, 237, 245);
+            text-align:center;
+            background-color: black;
+            width:200px;
+            height:60px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            border:4px solid rgb(159, 48, 48);
+            border-radius:2px 20px;
+            font-family:'Times New Roman', Times, serif;
+        }
+        h2:hover{
+            color:black;
+            background:white;
+        }
+        .enfant{
+           
+         display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:15px;
+
+        }
+        .parent2{
+            border:2px double black;
+           border-radius:20px;
+          
+        }
+        .parent2:hover{
+            background: rgb(29, 90, 126);
+            color:white;
+        }
+        .parent{
+            display:grid;
+            grid-template-columns:1fr 1fr 1fr;
+            gap:20px;
+        }
+        h1{
+            color:blue;
+            background-color: rgb(29, 90, 126);
+            border:3px solid blue;
+            border-radius:10px 30px;
+            width:200px;
+            text-align:center;
+             animation: p 2s infinite;
+            
+        }
+        .title{
+            display:flex;
+            justify-content:center;
+           
+            margin:12px;
+        }
+        .rows{
+            display:grid;
+            grid-template-rows:1fr 1fr 1fr;
+            gap:20px;
+            margin:12px 0px 0px 0px;
+
+        }
+        p{
+            text-align:left;
+             text-indent: 10px;
+             text-transform:capitalize;
+          
+            
+        }
+        @keyframes p{
+            0%{ transform :scale(1)
+            }
+            50%{ transform :scale(1.5)
+            }
+            100%{ transform :scale(1)
+            }
+        }
+        nav{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            background:blue;
+            height:60px;
+            
+        }
+        ul{
+            display:flex;
+            align-items:center;
+            gap:12px;
+            font-size:20px;
+            
+        }
+
+            
+
+        li{
+            list-style:none;
+           
+            
+        }
+        a{
+            text-decoration:none;
+            padding:10px;
+             color:rgb(34, 136, 21);
+        }
+        a:hover{
+            background:black;
+            color:white;
+            border-radius:10px 20px;
+        }
+        @media screen and (max-width:700px){
+            a{
+                font-size:50px;
+                
+            }
+            .rows{
+            display:grid;
+            grid-template-rows:1fr 1fr ;
+            gap:20px;
+            margin:12px 0px 0px 0px;
+
+        }
+        .parent{
+            display:grid;
+            grid-template-columns:1fr;
+            gap:10px;
+        }
+    }
+   input{
+        background:black;
+        color:white;
+        border:none;
+        padding:10px;
+        margin:10px;
+    }
+    .input{
+        display:flex;
+        justify-content:center;
+    }
+    img{
+        width:100px;
+        height:100px;
+        border-radius:50%;
+    box-shadow:10px 10px rgb(199, 199, 218);
+padding:10px;}
+        .img{
+        display: flex;
+       align-items:center;
+       justify-content:center;
+       padding:10px;
+        
+    }
+    </style>
+    <nav>
+
+        <ul>
+           
+             <li><a href="">Home</a></li> 
+             <li><a href="">Contact</a></li>
+             <li><a href="">Stock</a></li>
+              <li><a href="">Commentair</a></li>
+            
+            
+        </ul>
+
+
+    </nav>
+    <div class="title"><h1>La Natuer</h1></div>
+   
+ 
+    <div class="parent">
+        <div class="parent2"><div class="enfant"><h2>Thes Grasslands</h2></div><div class="img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL1Jb2-XyaDwqcks0I5dVCdjGtjag0wrlmY05gnguzSg&s=10" alt="the grasslands"></div><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore in accusamus cupiditate, sunt eos alias voluptatibus consequuntur voluptates unde voluptatem pariatur accusantium explicabo quaerat, quod voluptate dolorem nam ducimus? Error!</p></div>
+          <div class="parent2"><div class="enfant"><h2>Paradise found</h2></div><div class="img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBSs8ngo1Oj-fsM0GTK35ObK5u3cd1yxvU_YFX2l-bGA&s=10" alt="Paradise found"></div><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore in accusamus cupiditate, sunt eos alias voluptatibus consequuntur voluptates unde voluptatem pariatur accusantium explicabo quaerat, quod voluptate dolorem nam ducimus? Error!</p></div>
+          <div class="parent2"><div class="enfant"><h2>smoke on the water</h2></div><div class="img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBSs8ngo1Oj-fsM0GTK35ObK5u3cd1yxvU_YFX2l-bGA&s=10" alt="Paradise found"></div><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore in accusamus cupiditate, sunt eos alias voluptatibus consequuntur voluptates unde voluptatem pariatur accusantium explicabo quaerat, quod voluptate dolorem nam ducimus? Error!</p></div>
+    </div>
+     <div class="rows">
+        <div class="parent2"><img src="" alt="the grasslands"><div class="enfant"><h2>Thes Grasslands</h2></div><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore in accusamus cupiditate, sunt eos alias voluptatibus consequuntur voluptates unde voluptatem pariatur accusantium explicabo quaerat, quod voluptate dolorem nam ducimus? Error!</p></div>
+          <div class="parent2"><img src="" alt="Paradise found"><div class="enfant"><h2>Paradise found</h2></div><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore in accusamus cupiditate, sunt eos alias voluptatibus consequuntur voluptates unde voluptatem pariatur accusantium explicabo quaerat, quod voluptate dolorem nam ducimus? Lorem
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit fuga soluta odio enim deleniti magni, nulla quos, nemo quis saepe exercitationem eveniet cumque, dolores eos voluptatum quo! Perspiciatis, tempora dolor.
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Velit eos autem voluptatem, fugit, obcaecati ad saepe repudiandae fuga totam vitae dolor architecto inventore. Optio officiis laudantium cum corporis earum quas.
+            Facere dolores architecto placeat, delectus excepturi, sequi necessitatibus hic enim ullam aliquid, unde voluptatibus? Optio eius dolor fugit minima impedit. Maxime, iure corporis. Assumenda numquam saepe maiores fugit sint aperiam.
+            Nesciunt ratione molestiae quos sequi possimus perferendis dignissimos rem aut! Quos odit minus dignissimos ratione distinctio, nesciunt, quas, magni harum iusto temporibus expedita omnis corporis debitis! Quasi consectetur voluptates quas.
+            Mollitia, facere accusamus? Maxime, saepe minima explicabo laboriosam tempore dolorum eligendi exercitationem laudantium ratione sunt nulla eum, iure architecto velit quisquam odio nisi repellat nihil harum consequatur. Beatae, dolorum dolor?
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim possimus blanditiis eveniet magnam dignissimos, explicabo vero voluptates iure ullam dolore assumenda officiis fugiat tempora hic dolorum repudiandae illum a? Delectus.
+            Quisquam nesciunt distinctio debitis velit error odit. Dolore vitae maxime officiis, eaque nisi sit, saepe temporibus ab consectetur magni reprehenderit tempore adipisci. Sit repudiandae, quibusdam esse ea optio tempora similique?
+            Aliquam eum magni temporibus! Maxime nulla odit, possimus enim nobis omnis consectetur accusantium quos nisi ex iure ipsa ducimus quas corporis laudantium magni sed et eveniet commodi assumenda ab tempora?
+            Fugit quaerat, voluptatum a, tempore provident repellat dolorem eum, quos placeat ullam fuga! Vitae, fugit ea? Cum reprehenderit et mollitia, id quasi aspernatur magni quis, libero consequatur doloremque aliquid laudantium!
+            Iusto tenetur praesentium sunt molestiae, provident officia! Minima laudantium mollitia illum, quisquam consequuntur libero facilis, iure, vero quia neque animi? Fuga consequuntur ea explicabo quidem optio odit aspernatur recusandae voluptatum?
+        </p></div>
+          <div class="parent2"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTolRwqENiSu2xSIWLqb4yPNJTv9rYflfFn33s93F9qcA&s=10" alt="smoke"><div class="enfant"><h2>smoke on the water</h2></div><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore in accusamus cupiditate, sunt eos alias voluptatibus consequuntur voluptates unde voluptatem pariatur accusantium explicabo quaerat, quod voluptate dolorem nam ducimus? Error!</p></div>
+    </div>
+    <div class="input"> <input type="submit">
+    <input type="reset"></div>
+   
+</body>
+</html>

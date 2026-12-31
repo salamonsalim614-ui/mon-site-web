@@ -1,0 +1,223 @@
+*{
+margin:0;
+padding:0;
+
+}
+header{
+background-color: black;
+color:rgb(221, 138, 240);
+font-size:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0px 20px;
+height:40px;
+font-family:cursive;
+ position: fixed;
+  top: 0;
+  width:100%;
+
+}
+ul{
+	display:flex;
+gap:20px;
+align-items:center;
+
+list-style: none;
+
+color:white;
+font-size:15px;
+
+}
+a{
+text-decoration:none;
+color:white;
+padding: 30px;
+}
+
+main{
+
+  background-color: rgb(177, 166, 180);
+  height: 100%;
+}
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:100px;
+    padding: 60px;
+
+}
+.code{
+  	background-color: black;
+	  width:300px;
+    height:90px;
+    box-shadow:-5px 0 0 0 rgb(221, 138, 240);
+    border-radius: 5px;
+    color:white;
+   
+    
+}
+
+
+
+.modules{
+display:flex;
+flex-direction: column;
+justify-content:center;
+gap:5px;
+height: 400px;
+}
+.card1{
+display:grid;
+grid-template-columns:  repeat(3,1fr);
+gap:30px;
+max-width:1000px;
+margin: 0 auto;
+}
+ .card{
+	background-color:white;
+  width: 300px;
+   box-shadow:0 -5px 0 0 rgb(229, 140, 249);
+    border-radius: 5px;
+    height:80px;
+    padding: 10px;
+
+
+}
+
+
+
+
+.projets{
+  background-color: rgb(134, 106, 141);
+display:flex;
+flex-direction: column;
+justify-content:center;
+gap:10px;
+height:200px;
+
+
+}
+.card2{
+  display:grid;
+grid-template-columns:  repeat(3,1fr);
+gap:30px;
+max-width:1000px;
+margin: 0 auto;
+}
+.carde{
+background-color:white;
+  width: 300px;
+   box-shadow:0 -5px 0 0 rgb(244, 111, 22);
+    border-radius: 5px;
+    justify-content:center;
+     gap:10px;
+     height:80px;
+      padding: 10px ;
+     
+
+
+}
+
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 13px;
+ 
+  width: 100%;
+  gap: 20px;
+  
+}
+
+footer p {
+  margin: 0;
+}
+
+
+
+button{
+background-color: rgb(215, 138, 232);
+color:white;
+border: 2px solid rgb(179, 115, 194);
+border-radius:5px ;
+height: 30px;
+width: 150px;
+box-shadow: -5px 3px 0px 0px ;
+
+}
+.button {
+text-indent: 200px;
+}
+.button1 {
+
+padding:0px 0px 20px 139px;
+
+}
+.input{
+width: 1000px;
+
+gap: 20px;
+
+
+ 
+  
+}
+p{
+
+  font-size:15px;
+}
+.ul{
+
+  color:rgb(241, 237, 237);
+  font-size: 15px;
+  text-align:center;
+
+}
+.ul li{
+ background-color: rgb(244, 111, 22);
+  border-radius: 10px;
+  width:80px;
+ box-shadow: -4px 5px 0 0 rgb(73, 55, 43);
+ 
+
+  
+}
+
+ 
+
+h4{
+
+ font-family: Georgia, 'Times New Roman', Times, serif; 
+
+}
+h3{
+  text-indent: 115px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  padding: 20px;
+  font-size: 20px;
+}
+
+.contact1{
+
+
+padding:0px 0px 20px 139px;
+
+}
+@media (max-width:480px){.card1{
+display:grid;
+grid-template-columns:  repeat(1,1fr);
+gap:30px;
+max-width:1000px;
+margin: 0 auto;
+}
+.card2{
+  display:grid;
+grid-template-columns:  repeat(1,1fr);
+gap:30px;
+max-width:1000px;
+margin: 0 auto;
+}
+}

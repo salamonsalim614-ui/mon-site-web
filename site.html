@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="fontawesome/fontawesome-free-7.3.1-web/css/all.min.css">
+  <title>Mon site</title>
+</head> 
+<body>
+
+  <header>
+    <h1><i class="fa-solid fa-globe" style="color: rgb(221, 138, 240);"></i>Raja Elghazi</h1>
+    <nav>
+      <ul>
+        <li><a href="#accueil"><i class="fa-notdog fa-solid fa-user"></i>Accueil</a></li>
+        <li><a href="#modules"> <i class="fa-solid fa-memory"></i>Modules</a></li>
+        <li><a href="#projets"> <i class="fa-solid fa-diagram-project"></i>Projets</a></li>
+        <li><a href="#contact"> <i class="fa-solid fa-phone"></i>Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="accueil" class="hero">
+      <div>
+        <h2>Étudiant en <br>Développement <br>Digital, 1ère année</h2><br>
+        <p>
+          J'apprends à construire des sites web, des applications et des bases de <br>données.
+          Voici ce que j'ai appris et les projets que j'ai réalisés.
+        </p>
+        
+      </div>
+      <pre class="code"><code>&lt;h1&gt;Bonjour, monde !&lt;/h1&gt;
+
+let niveau = "1ère année";
+console.log("En route !");</code></pre>
+    </section>
+   <div class="button"><a href="#projets"><button type="button">Voir mes projets</button></a></div> 
+
+   <section id="modules" class="modules">
+      <h3>Ce que j'apprends</h3>
+  <div class="card1">
+      <div class="card">
+        <h4>HTML &amp; CSS</h4>
+        <p>Structurer une page, la mettre en forme et la rendre responsive avec les media queries.</p>
+      </div>
+
+      <div class="card">
+        <h4>JavaScript</h4>
+        <p>Variables, conditions, boucles, fonctions et manipulation du DOM.</p>
+      </div>
+
+      <div class="card">
+        <h4>Algorithmique</h4>
+        <p>Penser un problème étape par étape avant d'écrire le code.</p>
+      </div>
+
+      <div class="card">
+        <h4>Bases de données</h4>
+        <p>Modéliser des données et écrire des requêtes SQL simples.</p>
+      </div>
+
+      <div class="card">
+        <h4>Git et GitHub</h4>
+        <p>Versionner son code et travailler en équipe.</p>
+      </div>
+
+      <div class="card">
+        <h4>Communication</h4>
+        <p>Présenter un projet à l'oral et rédiger clairement.</p>
+      </div>
+      </div>
+    </section>
+
+    <section id="projets" class="projets">
+      <h3>Mes projets</h3>
+     <div class="card2">
+      <div class="carde">
+        <h4>Page de présentation</h4>
+        <p>Une page personnelle en HTML et CSS.</p>
+        <ul class="ul">
+          <li>HTLML</li>
+          <li>CSS</li>
+        
+        </ul>
+      </div>
+
+      <div class="carde">
+        <h4>Calculatrice</h4>
+        <p>Une calculatrice interactive.</p>
+        <ul class="ul">
+          <li>JavaScript</li>
+          
+        </ul>
+      </div>
+
+      <div class="carde">
+        <h4>Liste de tâches</h4>
+        <p>Ajouter, cocher et supprimer des tâches.</p>
+        <ul class="ul">
+          <li>JavaScript</li>
+          <li>DOM</li>
+        
+        </ul>
+      </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>Me contacter</h3>
+      <div class="contact1">
+      <form action="#" method="post">
+        <p>
+          <label for="nom">Nom</label><br>
+          <input class="input" type="text" id="nom" name="nom">
+        </p>
+
+        <p>
+          <label for="email">Email</label><br>
+          <input class="input" type="email" id="email" name="email">
+        </p>
+
+        <p>
+          <label for="message">Message</label><br>
+          <textarea class="input" id="message" name="message" rows="6"></textarea><br>
+         
+        </p>
+        
+      </form>
+      </div>
+      <div class="button1">  <button  type="submit">Envoyer</button></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 – Raja Elghazi · Développement Digital</p>
+  </footer>
+
+</body>
+</html>
